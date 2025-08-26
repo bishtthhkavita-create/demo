@@ -1,0 +1,80 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavyakart - Testing Page</title>
+    <style>
+     *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+        background: linear-gradient(135deg,#0f2027,#2a6458,#15a339);
+        color: white;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        text-align: center;
+        padding: 20px;
+    }
+    .address-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+        max-width: 800px;
+        margin: auto;
+    }
+    .address-box{
+        background-color: #2c5364;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 0 5px rgba(red, green, blue, alpha);
+    }
+    .address-box h3{
+        margin-top: 0;
+        color:brown
+    }
+    /* Responsive for mobile*/
+    @media (max-width:600px){
+        .address-container{
+            grid-template-columns: 1fr;
+        }
+    }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;"> Our Locations</h2>
+
+    <div class="address-container">
+        <div class="address-box">
+            <h3> Head office</h3>
+            <p> Supav solutions</p>
+            <p> 123 main street</p>
+            <p> New delhi, india</p>
+            <p> +91 987655676878</p>
+        </div>
+    <div class="address-box">
+        <h3>Branch office</h3>
+        <p>Supav Solutions</p>
+        <p> 45 park Avenue</p>
+        <p> Noida, Uttar Pradesh</p>
+        <p> +91455677888</p>
+    </div>
+    <div class="address-box">
+        <h3>Branch office</h3>
+        <p>Supav Solutions</p>
+        <p> 45 park Avenue</p>
+        <p> Noida, Uttar Pradesh</p>
+        <p> +91455677888</p>
+    </div>
+    </div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.2605706346503!2d77.4538000737521!3d28.62195158456425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cee6cd8f830af%3A0x932d16c491693da!2sHarshdeep%20public%20school%20Chipiyana%20Buzurg!5e0!3m2!1sen!2sin!4v1755093996097!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    
+</body>
+</html>

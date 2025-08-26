@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harshdeep Public School</title>
+  <style>
+  body{
+  background-color:rgb(169, 168, 168);
+  width: 98%;
+  margin: 10px;
+  color:white;
+  padding: 0%;
+  font-family: Arial, sans-serif;
+  margin-top: 10px;
+  border: 10px;
+  border-top: 5px solid;
+  border-right: 5px solid;
+  border-bottom: 5px solid;
+  border-left: 5px solid;
+  }
+  header{
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #1e1e1e;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  }
+  .navbar{
+  max-width: 100%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+   }
+  .logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  }
+  .logo img {
+  height: 50px;
+  width: 50px;
+  }
+  .menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  }
+  .menu li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: 0.3s
+  }
+  .menu li a:hover {
+    color: #ffe600;
+  }
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+  }
+  .menu-toggle span {
+     background: white;
+     height: 3px;
+     width: 25px;
+     margin: 4px 0;
+     border-radius: 3px;
+    }
+    @media (max-width: 768px){
+      .menu { 
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #0077ff;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+      }
+    }
+      .menu.active {
+        max-height: 350px;
+      }
+      .menu-toggle {
+         display: flex;
+      }
+    section {
+      padding: 40px 20px;
+      color: black;
+      font-size: 1.2rem;
+    }
+    .home {
+      color: white;
+      background-color: dimgrey;
+      margin:10px;
+      padding: 0;
+      }
+    .about {
+      color: white;
+      background-color: cadetblue;
+      margin:10px;
+      padding: 0;
+      }
+
+    .gallery {
+      background-color: lemonchiffon;
+      color: white;
+      margin:10px;
+      text-align: center;
+    }
+    .Our-Facility{
+      background-color: lightsalmon;
+      color: white;
+      margin: 10px;
+      text-align: center;
+    }
+    .Conatct-Us{
+      background-color:lightslategray;
+      color: white;
+      margin:10px;
+      text-align: center;
+    }
+    #gallery img {
+      width: 150px;
+      margin: 10px;
+      border: 2px solid white;
+      margin-left: 0cap;
+    }
+    
+   /* #contact {
+      background-color:slategray;
+      color: white;
+    }*/
+    footer.har {
+      background-color: green;
+      text-align: center;
+      font-size: 1.2rem;
+      color: white;
+      padding: 20px;
+    }
+    .center-img {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      height:400px;
+      width:100%;
+    }
+    h1{
+      text-align: center;
+      font-size: 3rem;
+      }
+    .corner-box {
+     position:relative;
+     top: 0;               /* use 'bottom: 0;' for bottom */
+     right: 0;             /* use 'left: 0;' for left */
+     width: 90px;
+     height: 90px;
+     background: orange;
+}
+.zoom-img {
+  width: 1000px; /* Image width */
+  height: 200px; /* Image height */
+  margin: 15px;
+  border-radius: 12px;
+  object-fit:var(#0077ff);/* Crops image nicely */
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+/* Hover effect */
+.zoom-img:hover {
+  transform: scale(1.15) rotate(1deg); /* Slight zoom + tilt */
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.7),
+              0 0 20px rgba(255, 255, 255, 0.4);
+  filter: brightness(1.1) contrast(1.1); /* Brighten on hover */
+}
+
+#topBtn {
+  position: fixed;       /* Always visible */
+  bottom: 20px;          /* Distance from bottom */
+  right: 20px;           /* Distance from right */
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+.address-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 5px;
+        width: 98%;
+        max-width: auto;
+        margin: 10px;
+    }
+    .address-box{
+        background-color:aqua;
+        padding: 5px;
+        border-radius: 8px;
+        box-shadow: 0 0 5px rgba(red, green, blue, alpha);
+        width: auto;
+        text-align: center;
+      }
+    /* Responsive for mobile*/
+    @media (max-width:600px){
+      .address-container{
+        grid-template-columns: 1fr;
+      }
+      }
+</style>
+    <script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+  }
+</script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="data:image/jpeg;base64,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" ,alt="">
+        Harshdeep Public School
+      </div>
+      <ul class="menu" id="menu">
+        <li><a href="#home">home</a></li>
+        <li><a href="#about us">about Us</a></li>
+        <li><a href="#gallery">gallery</a></li>
+        <li><a href="#Our-Facility">Our Facility</a></li>
+        <li><a href="#Contact Us">Contact Us</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+  <div class="center-img">
+  <img src="images/building.jpg" class="center-img" width="100%">
+</div>
+<div class=home id="home">
+    <h1>Home</h1>
+  <p>Video provides a powerful way to help you prove your point. When you click Online Video, you can paste in the embed code for the video you want to add. You can also type a keyword to search online for the video that best fits your document.
+To make your document look professionally produced, Word provides header, footer, cover page, and text box designs that complement each other. For example, you can add a matching cover page, header, and sidebar. Click Insert and then choose the elements you want from the different galleries.
+Themes and styles also help keep your document coordinated. When you click Design and choose a new Theme, the pictures, charts, and SmartArt graphics change to match your new theme. When you apply styles, your headings change to match the new theme.
+Save time in Word with new buttons that show up where you need them. To change the way a picture fits in your document, click it and a button for layout options appears next to it. When you work on a table, click where you want to add a row or a column, and then click the plus sign.
+Reading is easier, too, in the new Reading view. You can collapse parts of the document and focus on the text you want. If you need to stop reading before you reach the end, Word remembers where you left off - even on another device.
+
+</p>
+  </div>
+<div class="about us" id="about us">
+        <h1>About Us</h1>
+      <p>Video provides a powerful way to help you prove your point. When you click Online Video, you can paste in the embed code for the video you want to add. You can also type a keyword to search online for the video that best fits your document.
+To make your document look professionally produced, Word provides header, footer, cover page, and text box designs that complement each other. For example, you can add a matching cover page, header, and sidebar. Click Insert and then choose the elements you want from the different galleries.
+Themes and styles also help keep your document coordinated. When you click Design and choose a new Theme, the pictures, charts, and SmartArt graphics change to match your new theme. When you apply styles, your headings change to match the new theme.
+Save time in Word with new buttons that show up where you need them. To change the way a picture fits in your document, click it and a button for layout options appears next to it. When you work on a table, click where you want to add a row or a column, and then click the plus sign.
+Reading is easier, too, in the new Reading view. You can collapse parts of the document and focus on the text you want. If you need to stop reading before you reach the end, Word remembers where you left off - even on another device.
+</p>
+      </div>
+    <div class="gallery" id="gallery">
+        <h1>Gallery</h1>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWRcukqt9vDRcNzsrKXfnAlnlRlA2fAPeqiw&s" class="zoom-img" >
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbKhT2gAzYVtm9kcftTM0xKtUdXsPn54NU1w&s" class="zoom-img">
+      <img src="https://storage.googleapis.com/zmg-ldcallahabad/images/WhatsApp_Image_2024-02-16_at_11.11.36_26518441.jpg" class="zoom-img">
+      <img src="https://webcp.enablesoft.in/WebsiteImages/256_1/FlashPhoto/638555347658010231.jpeg" class="zoom-img">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ZAbOUw2UkEfNK8torRwb0zfofVDu0aAiYA&s" class="zoom-img">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmk8PhyF5EnxN1p_s-9FCVV7E46gqoA4bn0A&s" class="zoom-img">
+      <img src="https://ambienceschool.com/wp-content/uploads/2024/06/613A8315-1-scaled.jpg" class="zoom-img">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOZgOrlq-fEHg9DDsGRNbu9oWHptACyOp_pA&s" class="zoom-img">
+    </div>
+<div class="Our-Facility" id="Our-Facility">
+    
+        <h1>Our Facility</h1>
+      
+      <p>Video provides a powerful way to help you prove your point. When you click Online Video, you can paste in the embed code for the video you want to add. You can also type a keyword to search online for the video that best fits your document.
+To make your document look professionally produced, Word provides header, footer, cover page, and text box designs that complement each other. For example, you can add a matching cover page, header, and sidebar. Click Insert and then choose the elements you want from the different galleries.
+Themes and styles also help keep your document coordinated. When you click Design and choose a new Theme, the pictures, charts, and SmartArt graphics change to match your new theme. When you apply styles, your headings change to match the new theme.
+Save time in Word with new buttons that show up where you need them. To change the way a picture fits in your document, click it and a button for layout options appears next to it. When you work on a table, click where you want to add a row or a column, and then click the plus sign.
+Reading is easier, too, in the new Reading view. You can collapse parts of the document and focus on the text you want. If you need to stop reading before you reach the end, Word remembers where you left off - even on another device.
+</p>
+      </div>
+      <div class="Conatct-Us" id="Conatct-Us">
+        <h1>Contact Us</h1>
+        <p>Video provides a powerful way to help you prove your point. When you click Online Video, you can paste in the embed code for the video you want to add. You can also type a keyword to search online for the video that best fits your document.
+To make your document look professionally produced, Word provides header, footer, cover page, and text box designs that complement each other. For example, you can add a matching cover page, header, and sidebar. Click Insert and then choose the elements you want from the different galleries.
+Themes and styles also help keep your document coordinated. When you click Design and choose a new Theme, the pictures, charts, and SmartArt graphics change to match your new theme. When you apply styles, your headings change to match the new theme.
+Save time in Word with new buttons that show up where you need them. To change the way a picture fits in your document, click it and a button for layout options appears next to it. When you work on a table, click where you want to add a row or a column, and then click the plus sign.
+Reading is easier, too, in the new Reading view. You can collapse parts of the document and focus on the text you want. If you need to stop reading before you reach the end, Word remembers where you left off - even on another device.
+</p>
+<div>
+  <div class="address-container">
+    <div class="address-box">
+              <strong> Head office</strong>
+              <p> Supav solutions</p>
+              <p> 123 main street</p>
+              <p> New delhi, india</p>
+              <p> +91 987655676878</p>
+            </div>
+            <div class="address-box">
+              <strong>Branch office</strong>
+              <p>Supav Solutions</p>
+              <p> 45 park Avenue</p>
+              <p> Noida, Uttar Pradesh</p>
+              <p> +91455677888</p>
+            </div>
+            <div class="address-box">
+              <strong>Branch office</strong>
+              <p>Supav Solutions</p>
+              <p> 45 park Avenue</p>
+              <p> Noida, Uttar Pradesh</p>
+              <p> +91455677888</p>
+            </div>
+          <div class="address-box">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.2605706346503!2d77.4538000737521!3d28.62195158456425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cee6cd8f830af%3A0x932d16c491693da!2sHarshdeep%20public%20school%20Chipiyana%20Buzurg!5e0!3m2!1sen!2sin!4v1755093996097!5m2!1sen!2sin" width=100% height=100% style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" ></iframe>
+        </div>
+        </div>
+        <div>
+        <a href="#top">
+          <button id="topBtn">⬆ Top</button>
+        </a>
+        <div id="address-container"></div>
+      </div>
+    </div>
+      <footer class="har">
+        All rights reserved © Harshdeep Public School
+      </footer>
+    </body>
+    </html>
+
